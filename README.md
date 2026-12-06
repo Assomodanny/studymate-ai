@@ -140,7 +140,7 @@ In production, the browser calls `/api/gemini`, and that serverless function add
 
 ## Author
 
-Built by **[Your name]**.
+Built by **[TAOFEEK ABDUS SOMOD]**.
 
 ## License
 
